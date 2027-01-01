@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:4338ca&height=220&section=header&text=R.K.%20DHARINEESHRK&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineering%20%7C%20Data%20Analytics%20%7C%20Applied%20AI&descAlignY=54&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:4338ca&height=220&section=header&text=DHARINEESH%20R.K.&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DATA%20ENGINEERING%20%7C%20DATA%20ANALYTICS&descAlignY=54&descSize=18"/>
 
 <br/>
 
@@ -10,7 +11,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+resilient+data+pipelines;Engineering+columnar+Parquet+data+lakes;Authoring+SQL%2C+DuckDB+%26+PostgreSQL+models;Designing+enterprise+Power+BI+architectures;Applying+AI+to+tabular+analytics&font=Fira+Code&center=true&width=650&height=50&color=A5B4FC&vCenter=true&size=20&pause=1200&repeat=true"/>
+<img src="https://readme-typing-svg.demolab.com/?lines=Building+Data+Pipelines;Working+with+Python+and+SQL;Transforming+Raw+Data+into+Insights;Exploring+Modern+Data+Engineering;Developing+Practical+Data+Solutions&font=Fira+Code&center=true&width=650&height=50&color=A5B4FC&vCenter=true&size=20&pause=1200&repeat=true"/>
 
 </div>
 
@@ -18,165 +19,238 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **B.E. Computer Science & Engineering** student with a specialized focus on **Data Engineering & Analytical Systems**.
-- 🛠️ Engineering robust data flows: from IoT sensor ingestion and columnar Parquet lakes to relational data modeling and executive business intelligence.
-- 📐 Strong emphasis on **Data Contracts, Schema Validation, Deterministic Data Quality, and SQL Safety**.
-- 🤖 Integrating **Applied AI** (LLMs, agents, RAG, computer vision) as a powerful layer on top of solid data engineering foundations.
+Hi! I'm **Dharineesh R.K.**, a Computer Science and Engineering student at Kathir College of Engineering.
+
+I'm an aspiring **Data Engineer** interested in building practical data solutions using Python, SQL, databases, ETL workflows and analytics.
+
+My work involves:
+
+- Building data extraction, transformation and validation workflows.
+- Working with structured datasets and relational databases.
+- Developing analytical dashboards using Power BI and Excel.
+- Exploring efficient data storage formats such as Apache Parquet.
+- Experimenting with AI-assisted data analytics and RAG applications.
+
+I believe in learning through practical projects, continuous experimentation and solving real-world problems.
 
 ---
 
-## 🛠️ Verified Technical Stack
+## 🛠️ Technical Skills
 
 ### Core Data Engineering & Databases
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)]()
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)](https://duckdb.org/)
-[![Apache Parquet](https://img.shields.io/badge/Parquet-50A4E0?style=flat-square)](https://parquet.apache.org/)
-[![PyArrow](https://img.shields.io/badge/PyArrow-D22128?style=flat-square&logo=apache&logoColor=white)](https://arrow.apache.org/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 
-### Analytics, Business Intelligence & Modeling
-[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-yellow?style=flat-square)]()
-[![Dimensional Modeling](https://img.shields.io/badge/Dimensional_Modeling-Star%20%2F%20Constellation-blue?style=flat-square)]()
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)]()
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PyArrow](https://img.shields.io/badge/PyArrow-D22128?style=flat-square&logo=apache&logoColor=white)
+![Parquet](https://img.shields.io/badge/Apache_Parquet-50A4E0?style=flat-square)
 
-### Applied AI & Supporting Technologies
-[![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://www.nvidia.com/)
-[![YOLOv8](https://img.shields.io/badge/YOLOv8-Computer_Vision-00FFFF?style=flat-square)](https://ultralytics.com/)
-[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/)
-[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+**Concepts:** ETL Pipelines · Data Cleaning · Data Transformation · Data Validation · Schema Validation · Data Quality · Data Modelling · API Ingestion
+
+### Analytics & Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-yellow?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Concepts:** Data Analysis · Dashboard Development · PivotTables · Data Visualization · Dimensional Modelling · Business Analytics
+
+### Development Technologies
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+### AI & Computer Vision
+
+![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Computer_Vision-00FFFF?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**Areas:** RAG · AI-assisted Analytics · Computer Vision · Natural Language to SQL
+
+### Development & AI-Assisted Tools
+
+VS Code · Antigravity · Ollama · OpenCode · Claude · ChatGPT · Kimi · Docker Desktop · Postman · Jupyter Notebook · MySQL Workbench · Power BI Desktop · Microsoft Excel
+
+### Currently Learning
+
+Apache Airflow · Apache Kafka · PySpark · Delta Lake · dbt · Snowflake
 
 ---
 
-## 🏗️ End-to-End Data Engineering Journey
+## 🏗️ Data Engineering Workflow
 
-My projects connect into a coherent data engineering lifecycle:
+My projects cover different stages of the data lifecycle:
 
 ```mermaid
 flowchart LR
-    A[Raw Data Sources<br>IoT, CSV, JSON, Transducers] --> B[Validation & Ingestion<br>Bounds, Contracts, Duplicates]
-    B --> C[Processing & Normalization<br>PyArrow, Cleaners, DuckDB]
-    C --> D[Storage & Modeling<br>Parquet Lake, PostgreSQL, Star Schema]
-    D --> E[Analytics & Intelligence<br>Power BI, DAX, KPI Engines]
-    E --> F[AI-Assisted Consumption<br>NL-to-SQL, LLM Agents, RAG]
-
-    click B "https://github.com/DHARINEESHRK/aquaflow-smart-irrigation-data-engineering" "AquaFlow"
-    click C "https://github.com/DHARINEESHRK/LexAi-Dataset" "LexAI Dataset"
-    click D "https://github.com/DHARINEESHRK/Brazilian-Ecommerce-PowerBI-Dashboard" "Power BI Dashboard"
-    click F "https://github.com/DHARINEESHRK/Ai-Data_Analytics" "QueryLens"
+    A[Raw Data Sources] --> B[Data Extraction]
+    B --> C[Cleaning & Validation]
+    C --> D[Transformation]
+    D --> E[Database & Storage]
+    E --> F[Analytics & BI]
+    F --> G[AI-assisted Applications]
 ```
 
 ---
 
-## 🚀 Featured Flagship Projects
+## 🚀 Featured Projects
 
-<table>
+### 01. [TamilVerse — Tamil Verse Dataset](https://github.com/DHARINEESHRK/TamilVerse-Dataset)
 
-<tr>
-<td width="50%" valign="top">
+**Dataset Engineering · Completed**
 
-### 🔍 [QueryLens — AI Data Analyst Agent](https://github.com/DHARINEESHRK/Ai-Data_Analytics)
-**Primary Flagship | Data Engineering & Applied AI**
+An open-source Tamil language dataset designed for NLP, educational applications and Tamil language preservation.
 
-An end-to-end analytical platform that converts natural language business inquiries into validated SQL queries, executions, dynamic visualizations, and explanations.
+- 6,869 total records.
+- 247 Alphabet records.
+- 5,122 Classical Literature records.
+- 1,500 Vocabulary records.
+- Automated extraction, schema validation and unique ID verification.
+- 20/20 tests passed with zero ETL errors.
 
-- **Data Engineering**: Formal **Data Contracts (v1.0.0)**, Parquet columnar ingestion, read-only SQL AST execution guards.
-- **Data Quality**: 6-rule deterministic data quality validation engine.
-- **Testing & Observability**: 67 automated backend tests passing (100%), execution duration tracking, and query explainability.
-- **Tech Stack**: Python, FastAPI, DuckDB, Parquet, PyArrow, NVIDIA NIM, Docker.
+**Tech Stack:** Python, Pandas, JSON, OpenPyXL, Hugging Face Datasets, Pytest.
 
-</td>
-<td width="50%" valign="top">
+### 02. [F1-TrackIQ](https://github.com/DHARINEESHRK/F1-Track_IQ)
 
-### 🌱 [AquaFlow — IoT Telemetry Pipeline](https://github.com/DHARINEESHRK/aquaflow-smart-irrigation-data-engineering)
-**Secondary Flagship | IoT Data Engineering**
+**Data Engineering & Sports Analytics · ETL Complete, BI In Progress**
 
-A real-time telemetry ingestion and analytics pipeline processing physical environmental observations from ESP8266 microcontroller transducers.
+A historical Formula 1 data engineering and analytics project covering the 2010–2025 seasons.
 
-- **Data Engineering**: Deterministic transducer bounds validation, future timestamp guards, idempotent deduplication `(device_id, recorded_at)`.
-- **Relational Persistence**: Clean SQLAlchemy schema for devices, observations, and actuators with PostgreSQL/SQLite toggle.
-- **Analytics API**: Time-series rolling aggregations, daily minimum/maximum/average statistics, and dashboard data feeds.
-- **Tech Stack**: Python, FastAPI, PostgreSQL, SQLite, SQLAlchemy, Docker Compose.
+- 675 JSON files containing 14.66 MB of raw data.
+- 329 Grand Prix events.
+- 6,891 qualifying records.
+- 6,911 race records.
+- Zero missing or invalid records in the validated extraction.
+- Integrated into MySQL with Power BI dashboard development.
 
-</td>
-</tr>
+**Tech Stack:** Python, Pandas, Jolpica Ergast API, MySQL, SQL, Power BI.
 
-<tr>
-<td width="50%" valign="top">
+### 03. [QueryLens — AI Data Analyst Agent](https://github.com/DHARINEESHRK/Ai-Data_Analytics)
 
-### 📊 [Brazilian E-Commerce Power BI Dashboard](https://github.com/DHARINEESHRK/Brazilian-Ecommerce-PowerBI-Dashboard)
-**Analytics Flagship | Dimensional Modeling & BI**
+**AI-assisted Data Analytics · Ongoing**
 
-Executive-grade Power BI dashboard analyzing 100,000+ orders from the Brazilian marketplace Olist across sales, customer cohorts, and merchandise velocity.
+An AI-powered data analyst application designed to translate natural-language questions into SQL queries, execute validated queries and provide visualizations and explanations.
 
-- **Data Modeling**: **Fact Constellation Schema** separating multi-item orders and split payments from conformed customer/product/seller dimensions.
-- **DAX Architecture**: 14 production DAX measures utilizing safe division, filter context modifications, and customer retention segmentation.
-- **Automated Validation**: Python audit suite verifying 550,688 transactional records with **0 primary key** and **0 foreign key violations**.
-- **Tech Stack**: Microsoft Power BI, DAX, Power Query, Dimensional Modeling, Python.
+- CSV, XLSX, Parquet and PostgreSQL data ingestion.
+- DuckDB-based SQL execution.
+- Schema profiling and data analysis capabilities.
+- 62/62 backend tests passing.
+- Generalized agentic orchestration remains under development.
 
-</td>
-<td width="50%" valign="top">
+**Tech Stack:** Python, FastAPI, DuckDB, Parquet, PyArrow, NVIDIA NIM, Docker.
 
-### ⚖️ [LexAI Dataset & Parquet Engine](https://github.com/DHARINEESHRK/LexAi-Dataset)
-**Dataset Engineering | Columnar Storage**
+### 04. [AquaFlow — IoT Telemetry Pipeline](https://github.com/DHARINEESHRK/aquaflow-smart-irrigation-data-engineering)
 
-A production-grade, normalized legal corpus comprising 29,994 statutory documents, 855 central Acts, and 10,000 Supreme Court QA pairs.
+**IoT Data Engineering · Completed**
 
-- **Dataset Engineering**: Schema normalization, data dictionary (`DATA_SCHEMA.md`), and automated data validation across 79,988 records.
-- **Columnar Transformation**: Automated PyArrow Parquet conversion pipeline with ZSTD compression achieving **84.7% storage reduction** (140.5 MB $\rightarrow$ 21.47 MB).
-- **High Throughput**: 5x scan speedup, reading all 29,994 documents in **0.20 seconds**.
-- **Tech Stack**: Python, PyArrow, Apache Parquet, ZSTD, Pandas, Schema Validation.
+An IoT telemetry pipeline designed to collect, process, validate and serve sensor data through structured APIs.
 
-</td>
-</tr>
+- Physical transducer boundary validation.
+- Timestamp validation.
+- Idempotent deduplication using `(device_id, recorded_at)`.
+- PostgreSQL and SQLite persistence.
+- Time-series aggregation endpoints.
+- Six integration tests passing.
 
-<tr>
-<td width="50%" valign="top">
+**Tech Stack:** Python, FastAPI, PostgreSQL, SQLite, SQLAlchemy, Docker Compose.
 
-### 👁️ [Helmet Detection Computer Vision](https://github.com/DHARINEESHRK/Helmet_Detection)
-**Applied AI | Deep Learning Inference**
+### 05. [Brazilian E-Commerce Analytics Dashboard](https://github.com/DHARINEESHRK/Brazilian-Ecommerce-PowerBI-Dashboard)
 
-Real-time motorcycle helmet safety compliance detection pipeline utilizing YOLOv8 and Roboflow computer vision models to identify traffic safety violations from video feeds.
+**Business Intelligence & Data Modelling · Completed**
 
-- **Tech Stack**: Python, YOLOv8, OpenCV, Deep Learning, Roboflow.
+An e-commerce analytics project using the Brazilian Olist dataset to analyze business performance through dimensional modelling and interactive Power BI dashboards.
 
-</td>
-<td width="50%" valign="top">
+- Analysis of 100K+ orders.
+- Fact Constellation Schema.
+- 14 DAX measures.
+- Python audit across 550,688 transaction records.
+- Zero primary-key and foreign-key violations.
 
-### 📈 [Retail Sales Analytics Dashboard](https://github.com/DHARINEESHRK/Sales-Analytics-Dashboard-Excel)
-**Business Analytics | Spreadsheet Modeling**
+**Tech Stack:** Power BI, DAX, Power Query, Python, Dimensional Modelling.
 
-Interactive omnichannel retail sales dashboard analyzing 500 transaction records across 5 online marketplaces, demographic segments, and geographic regions.
+### 06. [LexAI — Dataset & Parquet Engine](https://github.com/DHARINEESHRK/LexAi-Dataset)
 
-- **Tech Stack**: Microsoft Excel, PivotTables, Dynamic Slicers, Python Validator.
+**Dataset Engineering · Completed**
 
-</td>
-</tr>
+A dataset engineering pipeline organizing Indian legal documents and Supreme Court question-answer data into validated structured datasets.
 
-</table>
+- 29,994 statutory documents.
+- 855 Central Acts.
+- 10,000 Supreme Court QA pairs.
+- 79,988 validated records.
+- JSON storage reduced from 140.50 MB to 21.47 MB using ZSTD-compressed Parquet.
+- 84.7% storage reduction.
+- Scan time improved from 0.87 seconds to 0.20 seconds.
+
+**Tech Stack:** Python, PyArrow, Apache Parquet, ZSTD, Pandas, Schema Validation.
+
+### 07. [Retail Sales Analytics Dashboard](https://github.com/DHARINEESHRK/Sales-Analytics-Dashboard-Excel)
+
+**Business Analytics · Completed**
+
+An interactive Microsoft Excel dashboard analyzing 500 retail transactions across five online marketplaces.
+
+- Amazon, Flipkart, Myntra, Ajio and Direct Web.
+- PivotTables and dynamic slicers.
+- KPI summaries.
+- Python data quality validation.
+- Zero duplicate Order IDs and zero nulls in the validation.
+
+**Tech Stack:** Microsoft Excel, PivotTables, Dynamic Slicers, Python.
+
+### 08. [Helmet Detection](https://github.com/DHARINEESHRK/Helmet_Detection)
+
+**Computer Vision · Supporting Project**
+
+A computer vision project designed to detect motorcycle helmet compliance across images, video files and webcam streams.
+
+**Tech Stack:** Python, YOLOv8, OpenCV, Roboflow.
 
 ---
 
-## 📚 Currently Learning & Next Engineering Focus
+## 📚 Learning & Growth
 
-I believe in continuous, deliberate improvement. These are the specific enterprise distributed technologies I am actively building projects with next:
+I'm continuously expanding my knowledge in modern data engineering.
 
-| Technology | Focus Area | Goal |
-| :--- | :--- | :--- |
-| **Apache Airflow** | Workflow Orchestration | Scheduling DAGs, sensor triggers, and automated data pipeline monitoring |
-| **Apache Kafka** | Event Streaming | Distributed message brokering and event-driven streaming ingestion |
-| **PySpark / Delta Lake** | Distributed Computing | Large-scale batch processing, distributed joins, and ACID lakehouse storage |
-| **dbt & Snowflake** | Analytics Engineering | Modular SQL transformations, testing, and modern cloud data warehousing |
+| Technology | Learning Focus |
+|---|---|
+| Apache Airflow | Workflow orchestration and DAG scheduling |
+| Apache Kafka | Event streaming and message processing |
+| PySpark | Distributed data processing |
+| Delta Lake | Lakehouse storage and data management |
+| dbt | Modular SQL transformations and testing |
+| Snowflake | Cloud data warehousing |
 
 ---
 
-## 📈 Activity & Contribution
+## 🎓 Education & Achievement
+
+**Bachelor of Engineering — Computer Science and Engineering**
+
+Kathir College of Engineering  
+2024 – 2028
+
+**Achievement**
+
+🏆 **AlgoRush Hackathon 2025 — 1st Place**  
+Kathir College of Engineering
+
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
@@ -188,8 +262,9 @@ I believe in continuous, deliberate improvement. These are the specific enterpri
 
 <br/><br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=DHARINEESHRK&show_icons=true&include_all_commits=true&hide=prs,issues&hide_rank=true&bg_color=00000000&title_color=818cf8&text_color=e2e8f0&icon_color=6366f1&border_color=4338ca&hide_border=true" alt="GitHub Stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DHARINEESHRK&layout=compact&bg_color=00000000&title_color=818cf8&text_color=e2e8f0&icon_color=6366f1&border_color=4338ca&hide_border=true" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=DHARINEESHRK&show_icons=true&include_all_commits=true&hide=prs,issues&hide_rank=true&bg_color=00000000&title_color=818cf8&text_color=e2e8f0&icon_color=6366f1&hide_border=true" alt="GitHub Stats" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DHARINEESHRK&layout=compact&bg_color=00000000&title_color=818cf8&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
 
 </div>
 
@@ -197,10 +272,10 @@ I believe in continuous, deliberate improvement. These are the specific enterpri
 
 ## 📬 Let's Connect
 
-- **Email**: [dharineeshrk213@gmail.com](mailto:dharineeshrk213@gmail.com)
-- **LinkedIn**: [linkedin.com/in/dharineeshrk](https://www.linkedin.com/in/dharineeshrk/)
-- **GitHub**: [github.com/DHARINEESHRK](https://github.com/DHARINEESHRK)
+- **Email:** [dharineeshrk213@gmail.com](mailto:dharineeshrk213@gmail.com)
+- **LinkedIn:** [linkedin.com/in/dharineeshrk](https://www.linkedin.com/in/dharineeshrk/)
+- **GitHub:** [github.com/DHARINEESHRK](https://github.com/DHARINEESHRK)
 
 <div align="center">
-<i>Open to Data Engineering, Data Analytics, and Applied AI opportunities.</i>
+<i>Learning, building and improving — one data project at a time.</i>
 </div>
